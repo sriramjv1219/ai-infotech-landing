@@ -17,25 +17,25 @@ const industriesList: IndustriesProps[] = [
     icon: "Blocks",
     title: "Healthcare and Pharma",
     description:
-      "Lorem ipsum dolor sit amet consectetur adipisicing elit. A odio velit cum aliquam. Natus consectetur dolores.",
+      "",
   },
   {
     icon: "LineChart",
     title: "Banking and Fintech",
     description:
-      "Lorem ipsum dolor sit amet consectetur adipisicing elit. A odio velit cum aliquam, natus consectetur.",
+       "",
   },
   {
     icon: "Wallet",
     title: "Retail and E-commerce",
     description:
-      "Lorem ipsum dolor sit amet consectetur adipisicing elit. Natus consectetur. A odio velit cum aliquam",
+       "",
   },
   {
     icon: "Sparkle",
     title: "Energy and Utilities",
     description:
-      "Lorem ipsum dolor sit amet consectetur adipisicing elit. A odio velit cum aliquam. Natus consectetur dolores.",
+       "",
   },
 ];
 
