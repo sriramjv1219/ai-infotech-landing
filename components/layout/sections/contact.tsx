@@ -214,14 +214,17 @@ export const ContactSection = () => {
                             </SelectTrigger>
                           </FormControl>
                           <SelectContent>
+                            <SelectItem value="Data Analytics">
+                              Data Analytics
+                            </SelectItem>
+                            <SelectItem value="Product Development">
+                              Product Development
+                            </SelectItem>
                             <SelectItem value="Web Development">
                               Web Development
                             </SelectItem>
-                            <SelectItem value="Topic 2">
-                              Topic 2
-                            </SelectItem>
-                            <SelectItem value="Topic 3">
-                              Topic 3
+                            <SelectItem value="Miscelleneous">
+                              Miscelleneous
                             </SelectItem>
                             {/* <SelectItem value="Mobile Development">
                               Mobile Development

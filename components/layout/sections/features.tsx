@@ -9,42 +9,80 @@ interface FeaturesProps {
 }
 
 const featureList: FeaturesProps[] = [
+
   {
     icon: "BadgeCheck",
-    title: "Modern Technology Expertise",
+    title: "Driving Innovation Across Industries",
     description:
-      "Our team works with modern cloud, AI, analytics, and product engineering ecosystems.",
+      "AI Infotech is helping organizations adapt and thrive in a rapidly evolving digital world through innovative technology solutions and forward-thinking strategies.",
   },
   {
     icon: "PictureInPicture",
-    title: "Scalable Architecture",
+    title: "Powered by Exceptional Talent",
     description:
-      "Solutions designed to grow with your business and evolving customer needs.",
+      "Our success is built on a team of dedicated professionals who share a passion for creativity, collaboration, and delivering meaningful business outcomes.",
   },
   {
     icon: "Goal",
-    title: "Agile & Transparent Delivery",
+    title: "Collaboration That Inspires Growth",
     description:
-      "Fast iterations, continuous collaboration, and complete visibility throughout the project lifecycle.",
+      "We foster a rewarding and dynamic environment where innovation flourishes, ideas are valued, and teams work together to achieve excellence.",
   },
   {
     icon: "TabletSmartphone",
-    title: "Business Focused Engineering",
+    title: "Connecting Businesses with Top IT Experts",
     description:
-      "We align technology solutions with measurable business outcomes.",
+      "Our experienced recruitment team identifies and delivers highly skilled IT professionals across specialized technology domains and industry verticals.",
   },
   {
     icon: "MousePointerClick",
-    title: "End to End Partnership",
+    title: "Solving the Toughest Talent Challenges",
     description:
-      "From strategy and architecture to deployment and support, we stay with you through the journey.",
+      "AI Infotech excels at sourcing hard-to-find skill sets and emerging technologies, enabling clients to access expertise that drives competitive advantage.",
   },
   {
     icon: "Newspaper",
-    title: "Customer Centric Collaboration",
+    title: "Delivering Quality with Accountability",
     description:
-      "We work as an extension of your team, ensuring transparent communication, flexibility, and solutions aligned with your business goals.",
+      "Backed by deep technical knowledge, strong domain expertise, and an agile mindset, our team provides reliable IT services while maintaining the highest standards of quality and responsibility.",
   },
+
+  // {
+  //   icon: "BadgeCheck",
+  //   title: "Modern Technology Expertise",
+  //   description:
+  //     "Our team works with modern cloud, AI, analytics, and product engineering ecosystems.",
+  // },
+  // {
+  //   icon: "PictureInPicture",
+  //   title: "Scalable Architecture",
+  //   description:
+  //     "Solutions designed to grow with your business and evolving customer needs.",
+  // },
+  // {
+  //   icon: "Goal",
+  //   title: "Agile & Transparent Delivery",
+  //   description:
+  //     "Fast iterations, continuous collaboration, and complete visibility throughout the project lifecycle.",
+  // },
+  // {
+  //   icon: "TabletSmartphone",
+  //   title: "Business Focused Engineering",
+  //   description:
+  //     "We align technology solutions with measurable business outcomes.",
+  // },
+  // {
+  //   icon: "MousePointerClick",
+  //   title: "End to End Partnership",
+  //   description:
+  //     "From strategy and architecture to deployment and support, we stay with you through the journey.",
+  // },
+  // {
+  //   icon: "Newspaper",
+  //   title: "Customer Centric Collaboration",
+  //   description:
+  //     "We work as an extension of your team, ensuring transparent communication, flexibility, and solutions aligned with your business goals.",
+  // },
 ];
 
 export const FeaturesSection = () => {
@@ -59,7 +97,7 @@ export const FeaturesSection = () => {
       </h2>
 
       <h3 className="md:w-1/2 mx-auto text-xl text-center text-muted-foreground mb-8">
-        Built for Speed, Scale, and Innovation
+        Driven by talented professionals committed to shared success.
       </h3>
 
       <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">

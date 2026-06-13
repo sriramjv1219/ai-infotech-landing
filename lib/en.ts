@@ -6,7 +6,7 @@ const en = {
     },
     hero: {
         part1: {
-            description: 'Transforming complex technology challenges into scalable software and data-driven solutions that help businesses innovate faster, improve efficiency, and achieve sustainable growth.',
+            description: 'Turning complex technology challenges into scalable solutions that drive innovation, efficiency, and sustainable growth.',
             scheduleButton: 'Schedule a consultation',
             exploreButton: 'Explore our services',
         },
@@ -22,7 +22,7 @@ const en = {
     },
     contact:{
         description:'Have an inquiry or feedback for us? Fill out the form below to contact our team and we’ll get back to you asap.',
-        email: 'example@aiinfotech.com',
+        email: 'contact@aiinfotechllc.com',
         phoneNum: '+1 (619) 123-4567',
         address: 'Tampa, 10150 Highland Manor Dr, 33610',
     }
