@@ -63,29 +63,29 @@ const routeList: RouteProps[] = [
 
 const featureList: FeatureProps[] = [
   {
-    title: "Big Data Engineering",
+    title: "Data Analytics",
     // description: "Highlight how your product solves user problems.",
   },
-  {
-    title: "ETL Solutions",
-    // description: "Leverages social proof elements to establish trust and credibility.",
-  },
-  {
-    title: "Business Intelligence",
-    // description: "Make your lead capture form visually appealing and strategically.",
-  },
-  {
-    title: "AI and Machine Learning",
-  },
+  // {
+  //   title: "ETL Solutions",
+  //   // description: "Leverages social proof elements to establish trust and credibility.",
+  // },
+  // {
+  //   title: "Business Intelligence",
+  //   // description: "Make your lead capture form visually appealing and strategically.",
+  // },
+  // {
+  //   title: "AI and Machine Learning",
+  // },
   {
     title: "Product Development",
   },
-  {
-    title: "Cloud Technology",
-  },
-  {
-    title: "DevOps",
-  },
+  // {
+  //   title: "Cloud Technology",
+  // },
+  // {
+  //   title: "DevOps",
+  // },
   {
     title: "Software Engineering",
   },
@@ -124,6 +124,15 @@ export const Navbar = () => {
               </SheetHeader>
 
               <div className="flex flex-col gap-2">
+                <Button
+                    key='aboutus'
+                    onClick={() => setIsOpen(false)}
+                    asChild
+                    variant="ghost"
+                    className="justify-start text-base"
+                  >
+                    <Link href="#about">About Us</Link>
+                  </Button>
                 {routeList.map(({ href, label }) => (
                   <Button
                     key={href}
@@ -150,6 +159,11 @@ export const Navbar = () => {
       {/* <!-- Desktop --> */}
       <NavigationMenu className="hidden lg:block mx-auto">
         <NavigationMenuList>
+          <NavigationMenuLink key='about' asChild>
+                <Link href="#about" className="text-base px-2">
+                  About Us
+                </Link>
+              </NavigationMenuLink>
           <NavigationMenuItem>
             <NavigationMenuTrigger className="bg-card text-base">
               {en.navbar.technologiesLabel}
@@ -158,13 +172,15 @@ export const Navbar = () => {
               <div className="grid w-[250px] gap-5 p-4">
                 <ul className="flex flex-col gap-2">
                   {featureList.map(({ title }) => (
-                    <li
-                      key={title}
-                      className="rounded-md p-3 text-sm hover:bg-muted"
-                    >
-                      <p className="mb-1 font-semibold leading-none text-foreground">
-                        {title}
-                      </p>
+                    <li key={title}>
+                      <Link
+                        href="#services"
+                        className="block rounded-md p-3 text-sm hover:bg-muted"
+                      >
+                        <p className="mb-1 font-semibold leading-none text-foreground">
+                          {title}
+                        </p>
+                      </Link>
                     </li>
                   ))}
                 </ul>

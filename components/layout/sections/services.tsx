@@ -23,21 +23,11 @@ const serviceList: ServiceProps[] = [
     pro: 0,
   },
   {
-    title: "Consulting",
+    title: "Data Analytics",
     description:
-      "Delivering strategic technology consulting to accelerate innovation, efficiency, and digital transformation initiatives.",
+      "Unlock the full potential of your data with our comprehensive data analytics services, including data engineering, business intelligence and AI-driven insights.",
     pro: 0,
-  },
-  {
-    title: "Offshore Onsite development and delivery",
-    description: "Providing flexible offshore and onsite development solutions to meet your business needs.",
-    pro: 0,
-  },
-  {
-    title: "Support and Maintenance",
-    description: "Ensure reliable performance, continuous improvements, and proactive support for your business-critical applications.",
-    pro: 1,
-  },
+  }
 ];
 
 export const ServicesSection = () => {
@@ -51,7 +41,8 @@ export const ServicesSection = () => {
         Technology Services Built Around Business Outcomes
       </h2>
       <h3 className="md:w-1/2 mx-auto text-xl text-center text-muted-foreground mb-8">
-       From consulting and product engineering to dedicated delivery and long-term support, AI Infotech provides end-to-end technology services that help businesses innovate faster, operate efficiently, and build scalable digital solutions.
+      Whether you&apos;re launching a new product, modernizing operations, or leveraging data for growth, our services are designed to deliver measurable business impact.
+       {/* From consulting and product engineering to dedicated delivery and long-term support, AI Infotech provides end-to-end technology services that help businesses innovate faster, operate efficiently, and build scalable digital solutions. */}
       </h3>
       <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4"></div>
 
