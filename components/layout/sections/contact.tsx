@@ -101,15 +101,6 @@ export const ContactSection = () => {
           <div className="flex flex-col gap-4">
             <div>
               <div className="flex gap-2 mb-1">
-                <Building2 />
-                <div className="font-bold">Find us</div>
-              </div>
-
-              <div>{en.contact.address}</div>
-            </div>
-
-            <div>
-              <div className="flex gap-2 mb-1">
                 <Phone />
                 <div className="font-bold">Call us</div>
               </div>
@@ -120,22 +111,10 @@ export const ContactSection = () => {
             <div>
               <div className="flex gap-2 mb-1">
                 <Mail />
-                <div className="font-bold">Mail US</div>
+                <div className="font-bold">Mail Us</div>
               </div>
 
               <div>{en.contact.email}</div>
-            </div>
-
-            <div>
-              <div className="flex gap-2">
-                <Clock />
-                <div className="font-bold">Visit us</div>
-              </div>
-
-              <div>
-                <div>Monday - Friday</div>
-                <div>8AM - 4PM</div>
-              </div>
             </div>
           </div>
         </div>

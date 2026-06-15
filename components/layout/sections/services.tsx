@@ -16,18 +16,54 @@ interface ServiceProps {
   description: string;
 }
 const serviceList: ServiceProps[] = [
+  // {
+  //   title: "Product Development",
+  //   description:
+  //     "Design and build modern digital products with scalable architecture and exceptional user experience.",
+  //   pro: 0,
+  // },
+  // {
+  //   title: "Data Analytics",
+  //   description:
+  //     "Unlock the full potential of your data with our comprehensive data analytics services, including data engineering, business intelligence and AI-driven insights.",
+  //   pro: 0,
+  // },
   {
-    title: "Product Development",
+    title: "Data Engineering",
+    description:
+      "Unlock the full potential of your data with our comprehensive data engineering services, including data integration, ETL processes, and data pipeline optimization.",
+    pro: 0,
+  },
+  {
+    title: "Data Science",
+    description:
+      "Leverage advanced analytics and machine learning techniques to extract actionable insights from your data, driving informed business decisions.",
+    pro: 0,
+  },
+  {
+    title: "IT Consulting Services",
+    description:
+      "Provide expert guidance and strategic insights to help businesses optimize their IT infrastructure, streamline operations and achieve their technology goals.",
+    pro: 0,
+  },
+  {
+    title: "Software Development",
     description:
       "Design and build modern digital products with scalable architecture and exceptional user experience.",
     pro: 0,
   },
   {
-    title: "Data Analytics",
+    title: "DevOps",
     description:
-      "Unlock the full potential of your data with our comprehensive data analytics services, including data engineering, business intelligence and AI-driven insights.",
+      "Implement and manage continuous integration and continuous delivery (CI/CD) pipelines, ensuring efficient and reliable software delivery.",
     pro: 0,
-  }
+  },
+  {
+    title: "Quality Assurance",
+    description:
+      "Ensure the highest quality standards for your software through rigorous testing, automated test frameworks, and continuous quality improvement processes.",
+    pro: 0,
+  },
 ];
 
 export const ServicesSection = () => {

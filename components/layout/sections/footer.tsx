@@ -41,7 +41,7 @@ export const FooterSection = () => {
             </Link>
           </div>
 
-          <div className="flex flex-col gap-2">
+          {/* <div className="flex flex-col gap-2">
             <h3 className="font-bold text-lg">Contact</h3>
             <div>
               <Link href="#" className="opacity-60 hover:opacity-100">
@@ -60,7 +60,7 @@ export const FooterSection = () => {
                 Instagram
               </Link>
             </div>
-          </div>
+          </div> */}
 
           <div className="flex flex-col gap-2">
             <h3 className="font-bold text-lg">Platforms</h3>
@@ -79,7 +79,7 @@ export const FooterSection = () => {
               </Link>
             </div>
 
-            <div>
+            {/* <div>
               <Link href="#" className="opacity-60 hover:opacity-100">
                 FAQ
               </Link>
@@ -89,7 +89,7 @@ export const FooterSection = () => {
               <Link href="#contact" className="opacity-60 hover:opacity-100">
                 Feedback
               </Link>
-            </div>
+            </div> */}
           </div>
 
           {/* <div className="flex flex-col gap-2">
@@ -112,16 +112,9 @@ export const FooterSection = () => {
         <section className="">
           <h3 className="text-sm text-muted-foreground">Local time: {currentTime}</h3>
 
-          {/* <h3 className="">
-            &copy; 2024 Designed and developed by
-            <Link
-              target="_blank"
-              href="https://github.com/sriramjv1219"
-              className="text-primary transition-all border-primary hover:border-b-2 ml-1"
-            >
-              Sriram JV
-            </Link>
-          </h3> */}
+          <h3 className="">
+            Copyright &copy; 2026 All Rights Reserved by AI Infotech LLC.
+          </h3>
         </section>
       </div>
     </footer>

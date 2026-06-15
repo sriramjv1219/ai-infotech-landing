@@ -63,8 +63,23 @@ const routeList: RouteProps[] = [
 
 const featureList: FeatureProps[] = [
   {
-    title: "Data Analytics",
+    title: "Data Engineering",
     // description: "Highlight how your product solves user problems.",
+  },
+  {
+    title: "Data Science",
+  },
+  {
+    title: "IT Consulting services",
+  },
+  {
+    title: "Software Development",
+  },
+  {
+    title: "DevOps",
+  },
+  {
+    title: "Quality Assurance",
   },
   // {
   //   title: "ETL Solutions",
@@ -77,18 +92,18 @@ const featureList: FeatureProps[] = [
   // {
   //   title: "AI and Machine Learning",
   // },
-  {
-    title: "Product Development",
-  },
   // {
-  //   title: "Cloud Technology",
+  //   title: "Product Development",
   // },
+  // // {
+  // //   title: "Cloud Technology",
+  // // },
+  // // {
+  // //   title: "DevOps",
+  // // },
   // {
-  //   title: "DevOps",
+  //   title: "Software Engineering",
   // },
-  {
-    title: "Software Engineering",
-  },
 ];
 
 export const Navbar = () => {
