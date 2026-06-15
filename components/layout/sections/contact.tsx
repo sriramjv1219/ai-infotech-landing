@@ -40,7 +40,7 @@ export const ContactSection = () => {
       firstName: "",
       lastName: "",
       email: "",
-      topic: "Web Development",
+      topic: "Software Development",
       message: "",
     },
   });
@@ -72,7 +72,7 @@ export const ContactSection = () => {
         firstName: "",
         lastName: "",
         email: "",
-        topic: "Web Development",
+        topic: "Software Development",
         message: "",
       });
     } catch (error) {
@@ -193,14 +193,21 @@ export const ContactSection = () => {
                             </SelectTrigger>
                           </FormControl>
                           <SelectContent>
-                            <SelectItem value="Data Analytics">
-                              Data Analytics
+                            <SelectItem value="Data Engineering">
+                              Data Engineering
                             </SelectItem>
-                            <SelectItem value="Product Development">
-                              Product Development
+                            <SelectItem value="Data Science">
+                              Data Science
                             </SelectItem>
-                            <SelectItem value="Web Development">
-                              Web Development
+                            <SelectItem value="IT Consulting services">
+                              IT Consulting services
+                            </SelectItem>
+                            <SelectItem value="Software Development">
+                              Software Development
+                            </SelectItem>
+                            <SelectItem value="DevOps">DevOps</SelectItem>
+                            <SelectItem value="Quality Assurance">
+                              Quality Assurance
                             </SelectItem>
                             <SelectItem value="Miscelleneous">
                               Miscelleneous
